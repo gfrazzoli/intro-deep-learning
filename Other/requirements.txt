@@ -1,0 +1,11 @@
+torch
+torchvision
+ipykernel
+pandas
+matplotlib
+tqdm
+torchsummary
+opencv-python
+requests
+scikit-learn
+seaborn
